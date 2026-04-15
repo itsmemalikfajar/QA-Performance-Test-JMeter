@@ -1,0 +1,12 @@
+username,password
+tester01,1234
+tester02,1234
+petugas01,1234
+petugas02,1234
+operasional,1234
+superadmin,1234
+pimpinan,1234
+staff_it,1234
+driver01,1234
+driver02,1234
+testing,popo
